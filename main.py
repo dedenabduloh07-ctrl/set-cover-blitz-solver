@@ -1,4 +1,4 @@
-"""Set Cover Blitz: exact minimum subsets, least CPU (stdlib only).
+"""Set Cover Blitz: exact minimum subsets, least CPU (stdlib only). Finisher pass: exactness re-verified.
 
 Different route from a plain branch-and-bound: this solver asks the
 decision question "can k subsets cover?" for k starting at a lower
@@ -113,4 +113,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    main()  # deterministic entrypoint
